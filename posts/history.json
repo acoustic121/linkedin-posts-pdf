@@ -135,7 +135,8 @@
     "Azure Availability Sets: Protect VMs From Planned & Unplanned Downtime",
     "Azure Blob vs File Storage: Which One to Use and When",
     "Azure App Service: Deploy Web Apps Without Managing Servers",
-    "Azure Functions: Run Code on Demand Without a Server"
+    "Azure Functions: Run Code on Demand Without a Server",
+    "Azure Service Bus: Reliable Messaging Between Microservices"
   ],
-  "last_updated": "2026-11-28T10:39:11.695146"
+  "last_updated": "2026-11-29T10:42:23.106457"
 }
