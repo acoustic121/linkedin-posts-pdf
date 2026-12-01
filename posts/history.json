@@ -137,7 +137,8 @@
     "Azure App Service: Deploy Web Apps Without Managing Servers",
     "Azure Functions: Run Code on Demand Without a Server",
     "Azure Service Bus: Reliable Messaging Between Microservices",
-    "Azure Front Door vs Application Gateway: Global vs Regional Load Balancing"
+    "Azure Front Door vs Application Gateway: Global vs Regional Load Balancing",
+    "Azure Private Link: Keep Traffic Off the Public Internet"
   ],
-  "last_updated": "2026-11-30T11:56:00.744860"
+  "last_updated": "2026-12-01T19:36:08.443983"
 }
