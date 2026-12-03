@@ -138,7 +138,8 @@
     "Azure Functions: Run Code on Demand Without a Server",
     "Azure Service Bus: Reliable Messaging Between Microservices",
     "Azure Front Door vs Application Gateway: Global vs Regional Load Balancing",
-    "Azure Private Link: Keep Traffic Off the Public Internet"
+    "Azure Private Link: Keep Traffic Off the Public Internet",
+    "Azure Bicep: The Modern Way to Write Infrastructure as Code"
   ],
-  "last_updated": "2026-12-01T19:36:08.443983"
+  "last_updated": "2026-12-03T00:44:20.249444"
 }
