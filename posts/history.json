@@ -139,7 +139,8 @@
     "Azure Service Bus: Reliable Messaging Between Microservices",
     "Azure Front Door vs Application Gateway: Global vs Regional Load Balancing",
     "Azure Private Link: Keep Traffic Off the Public Internet",
-    "Azure Bicep: The Modern Way to Write Infrastructure as Code"
+    "Azure Bicep: The Modern Way to Write Infrastructure as Code",
+    "Azure Landing Zone: Set Up a Production-Ready Azure Environment"
   ],
-  "last_updated": "2026-12-03T00:44:20.249444"
+  "last_updated": "2026-12-04T03:21:29.555628"
 }
