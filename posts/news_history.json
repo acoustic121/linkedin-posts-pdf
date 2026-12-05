@@ -1280,7 +1280,18 @@
     "AI Victory Conditions",
     "Did AI rediscover a cryptographic attack NSA had known since 2015?",
     "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "Ask HN: What non-AI products are you working on?"
+    "Ask HN: What non-AI products are you working on?",
+    "DoorDash Achieves 98% Cost Reduction in LLM Search Queries",
+    "https://dev.to/mrsaynothing/doordash-cut-llm-search-costs-98-by-moving-search-out-of-the-model-5hmb",
+    "OpenAI and Anthropic Call for Accelerated Post-Quantum Security Adoption",
+    "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "Adapting Byzantine Fault Tolerance for Decentralized Agent Fleets",
+    "https://dev.to/alex_aslam/consensus-without-centralization-voting-patterns-actually-work-for-agent-fleets-byzantine-ga9",
+    "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+    "AI Cyberattack on the Government of Canada has left defence vulnerable",
+    "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+    "Reinforcement Learning from Verifiable Rewards (eBook)",
+    "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)"
   ],
-  "last_updated": "2026-12-04T21:32:56.117976"
+  "last_updated": "2026-12-05T21:22:33.840300"
 }
