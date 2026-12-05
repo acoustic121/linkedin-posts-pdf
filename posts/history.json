@@ -140,7 +140,8 @@
     "Azure Front Door vs Application Gateway: Global vs Regional Load Balancing",
     "Azure Private Link: Keep Traffic Off the Public Internet",
     "Azure Bicep: The Modern Way to Write Infrastructure as Code",
-    "Azure Landing Zone: Set Up a Production-Ready Azure Environment"
+    "Azure Landing Zone: Set Up a Production-Ready Azure Environment",
+    "Zero Trust Architecture in Azure: Trust Nobody, Verify Everything"
   ],
-  "last_updated": "2026-12-04T03:21:29.555628"
+  "last_updated": "2026-12-05T10:56:46.092241"
 }
