@@ -141,7 +141,8 @@
     "Azure Private Link: Keep Traffic Off the Public Internet",
     "Azure Bicep: The Modern Way to Write Infrastructure as Code",
     "Azure Landing Zone: Set Up a Production-Ready Azure Environment",
-    "Zero Trust Architecture in Azure: Trust Nobody, Verify Everything"
+    "Zero Trust Architecture in Azure: Trust Nobody, Verify Everything",
+    "Terraform State File Explained: What It Is, Where It Lives, Why It Matters"
   ],
-  "last_updated": "2026-12-05T10:56:46.092241"
+  "last_updated": "2026-12-06T10:37:18.224787"
 }
