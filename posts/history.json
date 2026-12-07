@@ -142,7 +142,8 @@
     "Azure Bicep: The Modern Way to Write Infrastructure as Code",
     "Azure Landing Zone: Set Up a Production-Ready Azure Environment",
     "Zero Trust Architecture in Azure: Trust Nobody, Verify Everything",
-    "Terraform State File Explained: What It Is, Where It Lives, Why It Matters"
+    "Terraform State File Explained: What It Is, Where It Lives, Why It Matters",
+    "Terraform Import: Bring Manually Created Infrastructure Under IaC Control"
   ],
-  "last_updated": "2026-12-06T10:37:18.224787"
+  "last_updated": "2026-12-07T11:48:27.610751"
 }
