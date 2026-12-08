@@ -143,7 +143,8 @@
     "Azure Landing Zone: Set Up a Production-Ready Azure Environment",
     "Zero Trust Architecture in Azure: Trust Nobody, Verify Everything",
     "Terraform State File Explained: What It Is, Where It Lives, Why It Matters",
-    "Terraform Import: Bring Manually Created Infrastructure Under IaC Control"
+    "Terraform Import: Bring Manually Created Infrastructure Under IaC Control",
+    "terraform taint Explained: Force-Recreate a Single Broken Resource"
   ],
-  "last_updated": "2026-12-07T11:48:27.610751"
+  "last_updated": "2026-12-08T13:28:01.388369"
 }
