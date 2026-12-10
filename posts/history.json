@@ -145,7 +145,8 @@
     "Terraform State File Explained: What It Is, Where It Lives, Why It Matters",
     "Terraform Import: Bring Manually Created Infrastructure Under IaC Control",
     "terraform taint Explained: Force-Recreate a Single Broken Resource",
-    "Terraform Remote Backend: Why You Should Never Use Local State in Teams"
+    "Terraform Remote Backend: Why You Should Never Use Local State in Teams",
+    "Lost Your Terraform State File? Here Is How You Recover From It"
   ],
-  "last_updated": "2026-12-09T15:08:06.539168"
+  "last_updated": "2026-12-10T16:59:43.249279"
 }
