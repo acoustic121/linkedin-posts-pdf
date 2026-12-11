@@ -146,7 +146,8 @@
     "Terraform Import: Bring Manually Created Infrastructure Under IaC Control",
     "terraform taint Explained: Force-Recreate a Single Broken Resource",
     "Terraform Remote Backend: Why You Should Never Use Local State in Teams",
-    "Lost Your Terraform State File? Here Is How You Recover From It"
+    "Lost Your Terraform State File? Here Is How You Recover From It",
+    "Terraform Workspaces: Manage Dev, Staging & Prod With One Codebase"
   ],
-  "last_updated": "2026-12-10T16:59:43.249279"
+  "last_updated": "2026-12-11T18:24:39.168733"
 }
