@@ -147,7 +147,8 @@
     "terraform taint Explained: Force-Recreate a Single Broken Resource",
     "Terraform Remote Backend: Why You Should Never Use Local State in Teams",
     "Lost Your Terraform State File? Here Is How You Recover From It",
-    "Terraform Workspaces: Manage Dev, Staging & Prod With One Codebase"
+    "Terraform Workspaces: Manage Dev, Staging & Prod With One Codebase",
+    "Terraform lifecycle Block: create_before_destroy, prevent_destroy & More"
   ],
-  "last_updated": "2026-12-11T18:24:39.168733"
+  "last_updated": "2026-12-12T17:03:15.278817"
 }
