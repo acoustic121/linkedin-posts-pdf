@@ -148,7 +148,8 @@
     "Terraform Remote Backend: Why You Should Never Use Local State in Teams",
     "Lost Your Terraform State File? Here Is How You Recover From It",
     "Terraform Workspaces: Manage Dev, Staging & Prod With One Codebase",
-    "Terraform lifecycle Block: create_before_destroy, prevent_destroy & More"
+    "Terraform lifecycle Block: create_before_destroy, prevent_destroy & More",
+    "Terraform Secrets Management: Keep API Keys Out of State Files"
   ],
-  "last_updated": "2026-12-12T17:03:15.278817"
+  "last_updated": "2026-12-13T16:16:02.476652"
 }
