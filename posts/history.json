@@ -149,7 +149,9 @@
     "Lost Your Terraform State File? Here Is How You Recover From It",
     "Terraform Workspaces: Manage Dev, Staging & Prod With One Codebase",
     "Terraform lifecycle Block: create_before_destroy, prevent_destroy & More",
-    "Terraform Secrets Management: Keep API Keys Out of State Files"
+    "Terraform Secrets Management: Keep API Keys Out of State Files",
+    "Terraform in CI/CD: Automate terraform plan & apply in GitLab Pipelines",
+    "Terraform Multi-Cloud: Manage AWS & Azure Resources in One Codebase"
   ],
-  "last_updated": "2026-12-13T16:16:02.476652"
+  "last_updated": "2026-12-14T17:45:11.220267"
 }
