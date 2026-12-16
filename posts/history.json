@@ -152,7 +152,8 @@
     "Terraform Secrets Management: Keep API Keys Out of State Files",
     "Terraform in CI/CD: Automate terraform plan & apply in GitLab Pipelines",
     "Terraform Multi-Cloud: Manage AWS & Azure Resources in One Codebase",
-    "CrashLoopBackOff Explained: Why It Happens and How to Fix It"
+    "CrashLoopBackOff Explained: Why It Happens and How to Fix It",
+    "Kubernetes Pod Stuck in Pending: 5 Root Causes and How to Debug"
   ],
-  "last_updated": "2026-12-15T21:53:53.370607"
+  "last_updated": "2026-12-16T13:36:23.804170"
 }
