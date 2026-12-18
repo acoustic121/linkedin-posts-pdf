@@ -154,7 +154,8 @@
     "Terraform Multi-Cloud: Manage AWS & Azure Resources in One Codebase",
     "CrashLoopBackOff Explained: Why It Happens and How to Fix It",
     "Kubernetes Pod Stuck in Pending: 5 Root Causes and How to Debug",
-    "OOMKilled in Kubernetes: What It Means and How to Prevent It"
+    "OOMKilled in Kubernetes: What It Means and How to Prevent It",
+    "How to Debug a Kubernetes Service That Is Not Reaching Its Pods"
   ],
-  "last_updated": "2026-12-17T08:38:49.895619"
+  "last_updated": "2026-12-18T08:31:07.998281"
 }
