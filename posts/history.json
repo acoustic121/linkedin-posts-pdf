@@ -155,7 +155,8 @@
     "CrashLoopBackOff Explained: Why It Happens and How to Fix It",
     "Kubernetes Pod Stuck in Pending: 5 Root Causes and How to Debug",
     "OOMKilled in Kubernetes: What It Means and How to Prevent It",
-    "How to Debug a Kubernetes Service That Is Not Reaching Its Pods"
+    "How to Debug a Kubernetes Service That Is Not Reaching Its Pods",
+    "Kubernetes Rolling Updates & Rollbacks: Deploy Safely Without Downtime"
   ],
-  "last_updated": "2026-12-18T08:31:07.998281"
+  "last_updated": "2026-12-19T08:11:50.786450"
 }
