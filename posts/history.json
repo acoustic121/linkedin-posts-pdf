@@ -156,7 +156,8 @@
     "Kubernetes Pod Stuck in Pending: 5 Root Causes and How to Debug",
     "OOMKilled in Kubernetes: What It Means and How to Prevent It",
     "How to Debug a Kubernetes Service That Is Not Reaching Its Pods",
-    "Kubernetes Rolling Updates & Rollbacks: Deploy Safely Without Downtime"
+    "Kubernetes Rolling Updates & Rollbacks: Deploy Safely Without Downtime",
+    "Kubernetes Node Maintenance: How to Safely Cordon and Drain a Node"
   ],
-  "last_updated": "2026-12-19T08:11:50.786450"
+  "last_updated": "2026-12-20T08:28:27.113228"
 }
