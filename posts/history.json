@@ -159,7 +159,8 @@
     "Kubernetes Rolling Updates & Rollbacks: Deploy Safely Without Downtime",
     "Kubernetes Node Maintenance: How to Safely Cordon and Drain a Node",
     "Kubernetes Network Policies: Control Traffic Between Pods",
-    "Kubernetes Init Containers: Run Setup Tasks Before Your App Starts"
+    "Kubernetes Init Containers: Run Setup Tasks Before Your App Starts",
+    "Kubernetes DaemonSets: Run a Pod on Every Node in Your Cluster"
   ],
-  "last_updated": "2026-12-22T09:15:15.068706"
+  "last_updated": "2026-12-23T08:55:24.162806"
 }
