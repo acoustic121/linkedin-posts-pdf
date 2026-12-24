@@ -160,7 +160,8 @@
     "Kubernetes Node Maintenance: How to Safely Cordon and Drain a Node",
     "Kubernetes Network Policies: Control Traffic Between Pods",
     "Kubernetes Init Containers: Run Setup Tasks Before Your App Starts",
-    "Kubernetes DaemonSets: Run a Pod on Every Node in Your Cluster"
+    "Kubernetes DaemonSets: Run a Pod on Every Node in Your Cluster",
+    "Kubernetes Operators: Automate Day-2 Operations for Complex Apps"
   ],
-  "last_updated": "2026-12-23T08:55:24.162806"
+  "last_updated": "2026-12-24T09:01:16.052171"
 }
