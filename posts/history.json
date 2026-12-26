@@ -162,7 +162,8 @@
     "Kubernetes Init Containers: Run Setup Tasks Before Your App Starts",
     "Kubernetes DaemonSets: Run a Pod on Every Node in Your Cluster",
     "Kubernetes Operators: Automate Day-2 Operations for Complex Apps",
-    "Docker Container Stuck or Failing? Here Is How to Debug It Live"
+    "Docker Container Stuck or Failing? Here Is How to Debug It Live",
+    "Docker Namespaces & cgroups: How Containers Stay Isolated"
   ],
-  "last_updated": "2026-12-25T09:14:23.734853"
+  "last_updated": "2026-12-26T08:50:33.105902"
 }
