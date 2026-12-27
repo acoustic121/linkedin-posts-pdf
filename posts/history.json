@@ -163,7 +163,9 @@
     "Kubernetes DaemonSets: Run a Pod on Every Node in Your Cluster",
     "Kubernetes Operators: Automate Day-2 Operations for Complex Apps",
     "Docker Container Stuck or Failing? Here Is How to Debug It Live",
-    "Docker Namespaces & cgroups: How Containers Stay Isolated"
+    "Docker Namespaces & cgroups: How Containers Stay Isolated",
+    "Docker Swarm vs Kubernetes: Which Orchestrator Should You Learn?",
+    "Blue-Green Deployment: Ship New Versions With Zero Downtime"
   ],
-  "last_updated": "2026-12-26T08:50:33.105902"
+  "last_updated": "2026-12-27T09:06:50.600665"
 }
