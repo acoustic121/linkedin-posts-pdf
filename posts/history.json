@@ -165,7 +165,8 @@
     "Docker Container Stuck or Failing? Here Is How to Debug It Live",
     "Docker Namespaces & cgroups: How Containers Stay Isolated",
     "Docker Swarm vs Kubernetes: Which Orchestrator Should You Learn?",
-    "Blue-Green Deployment: Ship New Versions With Zero Downtime"
+    "Blue-Green Deployment: Ship New Versions With Zero Downtime",
+    "Canary Deployment Explained: Release to 5% of Users First"
   ],
-  "last_updated": "2026-12-27T09:06:50.600665"
+  "last_updated": "2026-12-28T09:59:37.440365"
 }
