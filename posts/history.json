@@ -166,7 +166,8 @@
     "Docker Namespaces & cgroups: How Containers Stay Isolated",
     "Docker Swarm vs Kubernetes: Which Orchestrator Should You Learn?",
     "Blue-Green Deployment: Ship New Versions With Zero Downtime",
-    "Canary Deployment Explained: Release to 5% of Users First"
+    "Canary Deployment Explained: Release to 5% of Users First",
+    "CI/CD Security (Shift Left): Catch Vulnerabilities Before They Hit Prod"
   ],
-  "last_updated": "2026-12-28T09:59:37.440365"
+  "last_updated": "2026-12-29T09:46:24.904234"
 }
