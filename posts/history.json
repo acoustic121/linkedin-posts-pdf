@@ -167,7 +167,8 @@
     "Docker Swarm vs Kubernetes: Which Orchestrator Should You Learn?",
     "Blue-Green Deployment: Ship New Versions With Zero Downtime",
     "Canary Deployment Explained: Release to 5% of Users First",
-    "CI/CD Security (Shift Left): Catch Vulnerabilities Before They Hit Prod"
+    "CI/CD Security (Shift Left): Catch Vulnerabilities Before They Hit Prod",
+    "Flaky Tests in CI/CD: What They Are and How to Eliminate Them"
   ],
-  "last_updated": "2026-12-29T09:46:24.904234"
+  "last_updated": "2026-12-30T09:37:54.786886"
 }
