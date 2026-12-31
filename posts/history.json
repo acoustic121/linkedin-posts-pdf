@@ -168,7 +168,8 @@
     "Blue-Green Deployment: Ship New Versions With Zero Downtime",
     "Canary Deployment Explained: Release to 5% of Users First",
     "CI/CD Security (Shift Left): Catch Vulnerabilities Before They Hit Prod",
-    "Flaky Tests in CI/CD: What They Are and How to Eliminate Them"
+    "Flaky Tests in CI/CD: What They Are and How to Eliminate Them",
+    "Feature Flags: Deploy Unfinished Features Safely to Production"
   ],
-  "last_updated": "2026-12-30T09:37:54.786886"
+  "last_updated": "2026-12-31T09:38:16.653517"
 }
