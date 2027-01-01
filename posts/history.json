@@ -169,7 +169,8 @@
     "Canary Deployment Explained: Release to 5% of Users First",
     "CI/CD Security (Shift Left): Catch Vulnerabilities Before They Hit Prod",
     "Flaky Tests in CI/CD: What They Are and How to Eliminate Them",
-    "Feature Flags: Deploy Unfinished Features Safely to Production"
+    "Feature Flags: Deploy Unfinished Features Safely to Production",
+    "Microservices CI/CD: How to Manage Pipelines for 20 Services at Once"
   ],
-  "last_updated": "2026-12-31T09:38:16.653517"
+  "last_updated": "2027-01-01T09:56:53.466288"
 }
