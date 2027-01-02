@@ -170,7 +170,8 @@
     "CI/CD Security (Shift Left): Catch Vulnerabilities Before They Hit Prod",
     "Flaky Tests in CI/CD: What They Are and How to Eliminate Them",
     "Feature Flags: Deploy Unfinished Features Safely to Production",
-    "Microservices CI/CD: How to Manage Pipelines for 20 Services at Once"
+    "Microservices CI/CD: How to Manage Pipelines for 20 Services at Once",
+    "Database Migrations in CI/CD: How to Schema-Change Without Breaking Prod"
   ],
-  "last_updated": "2027-01-01T09:56:53.466288"
+  "last_updated": "2027-01-02T09:23:27.937939"
 }
